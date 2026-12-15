@@ -8,7 +8,7 @@ import os
 
 LINE = (
     "Sorry I'm late - I put my keys somewhere safe, and past me "
-    "has lawyered up and refuses to cooperate with the investigation."
+    "has lawyered up and won't cooperate with the investigation."
 )
 
 
